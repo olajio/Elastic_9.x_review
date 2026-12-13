@@ -1,11 +1,11 @@
-# TASK 12
+# TASK 10
 
 **Summary:** [9.x][KSS] Run Kibana Session State script, AAP playbook and test harness against Kibana 9.x
 
 **Issue Type:** Task
-**Epic Link:** Elastic 9.x review: impact on Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State script
+**Epic Link:** Elastic 9.x review: Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State
 **Component / script:** Kibana Session State script
-**Blocked by:** Task 11
+**Blocked by:** Task 09
 **Story points:** _estimate_
 **Priority:** Medium (placeholder, adjust)
 **Labels:** `elastic-9.x`, `kibana-session-state`
