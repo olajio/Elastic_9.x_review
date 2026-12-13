@@ -1,11 +1,11 @@
-# TASK 10
+# TASK 08
 
 **Summary:** [9.x][DDV] Validate Duplicate Data View toolkit detection, sharing rules and cleanup end to end on Kibana 9.x
 
 **Issue Type:** Task
-**Epic Link:** Elastic 9.x review: impact on Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State script
+**Epic Link:** Elastic 9.x review: Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State
 **Component / script:** Duplicate Data View toolkit
-**Blocked by:** Task 09
+**Blocked by:** Task 07
 **Story points:** _estimate_
 **Priority:** Medium (placeholder, adjust)
 **Labels:** `elastic-9.x`, `duplicate-data-views`

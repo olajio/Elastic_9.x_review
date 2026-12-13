@@ -1,9 +1,9 @@
-# TASK 08
+# TASK 06
 
 **Summary:** [9.x][DHM] Review Dashboard Health Monitor alerting rules and monitor dashboard (Vega) on Kibana 9.x
 
 **Issue Type:** Task
-**Epic Link:** Elastic 9.x review: impact on Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State script
+**Epic Link:** Elastic 9.x review: Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State
 **Component / script:** Dashboard Health Monitor
 **Blocked by:** Task 01, Task 02
 **Story points:** _estimate_

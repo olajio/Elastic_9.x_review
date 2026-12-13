@@ -1,9 +1,9 @@
-# TASK 07
+# TASK 05
 
 **Summary:** [9.x][DHM] Review Dashboard Health Monitor Elasticsearch setup and writes (ILM, index template, data stream, bulk, API key) on 9.x
 
 **Issue Type:** Task
-**Epic Link:** Elastic 9.x review: impact on Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State script
+**Epic Link:** Elastic 9.x review: Dashboard Health Monitor, Duplicate Data View toolkit and Kibana Session State
 **Component / script:** Dashboard Health Monitor
 **Blocked by:** Task 01, Task 02
 **Story points:** _estimate_
@@ -18,7 +18,7 @@
 
 - ILM policy and index template apply on 9.x without errors or deprecation warnings; any settings rejected or deprecated in 9.x are listed
 - Data stream is created and a full collection cycle writes documents via `_bulk`; mapping (including nested `panels`) matches 8.x
-- Confirm the data stream does not fall under logsdb/other 9.x default index modes unexpectedly, and document the effective index mode
+- The effective index mode and settings of the `dashboard-health-monitor` backing indices on 9.x are recorded and match what the template asks for
 - `check_access.py` passes on 9.x with the production-equivalent API key, including cross-cluster (CCS) reads with `remote_indices`
 - `baseline.py` queries return the same results on 9.x for the same data
 - Data written by 8.x and 9.x is readable side by side (no mapping conflicts during the upgrade window)
